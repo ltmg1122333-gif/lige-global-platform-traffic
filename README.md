@@ -1,5 +1,7 @@
 # 跨境长安李哥 · 全球跨境平台流量查询
 
+## Cross-Border Lige · Global Cross-Border Platform Traffic Lookup
+
 21 个跨境平台月访问量查询。
 
 打开 `index.html` 即可使用，无需安装。
